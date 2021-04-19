@@ -8,3 +8,19 @@ Rust also offer some other advantages like.
 * Zero cost abstraction
 * Minimal runtime
 
+# What is cargo?
+ To compile rust we will use
+
+ ` rustc filename.rs`
+
+ While this is fine for this small program. almost no program use the rust compiler directly. Instead they use Rust build tool and dependency manager,cargo.
+
+Cargo will do lots of thing for us:
+
+* Creating new project with simple command `cargo new`.
+* Build your project with `cargo build`.
+* Building and running project with `cargo run`.
+* Testing project `cargo test`.
+* Checking project type check `cargo check`.
+* Building documentation for project with `cargo doc`.
+* Publishing a library to crates.io with `cargo publish`.
