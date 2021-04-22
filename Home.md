@@ -24,3 +24,28 @@ Cargo will do lots of thing for us:
 * Checking project type check `cargo check`.
 * Building documentation for project with `cargo doc`.
 * Publishing a library to crates.io with `cargo publish`.
+
+# Core Data Types
+ Rust is statically typed language which means it must know what type of variable at a compile time.
+ Basically most of the time compiler will infer the type based on the value we use. Rust has
+ 
+ ## Integer 
+
+        An integer is a number without any fraction.
+
+        `let a: i8 = 10; i=signed, 8-bits = (0 - 2^(N-1) - 1)->(0 - 255)`
+        `let b: u8 = 20; u=unsigned, 8bits = (-2^(N-1) ... 2^(N-1)) -> (-128 - 127)`
+
+ ## Floating
+
+        Number with decimal points, There are two types which are f32,f64
+
+       `let a_float: f32 = 2.5;`
+
+## Boolean
+         Boolean will have two possible values true or false.
+        
+         `let a_bool = true;`
+       
+
+
