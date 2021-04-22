@@ -35,7 +35,7 @@ Cargo will do lots of thing for us:
 
         `let a: i8 = 10; i=signed, 8-bits = (0 - 2^(N-1) - 1)->(0 - 255)`
         `let b: u8 = 20; u=unsigned, 8bits = (-2^(N-1) ... 2^(N-1)) -> (-128 - 127)`
-
+    
  ## Floating
 
         Number with decimal points, There are two types which are f32,f64
@@ -47,5 +47,13 @@ Cargo will do lots of thing for us:
         
          `let a_bool = true;`
        
+## The Character Type
+        Rust also has primitive alphabetic type
+
+        ` let a_char = 'a';`
+
+
+
+
 
 
