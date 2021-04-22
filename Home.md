@@ -62,6 +62,18 @@ Cargo will do lots of thing for us:
      `let a = 5;`
    `} //a scoped end here if we try to access a outside this scope we will get error`
 
+## Shadowing
+  We can define variable name same with previous defined name which is called shadowing.
+
+     
+`  fn shadowing(){`
+   `let a = 10;`
+   `{`
+    `let a = 20;`
+    `println!("{}",a);`
+   `}`
+  `}`
+ 
   
  
      
