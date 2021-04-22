@@ -55,5 +55,13 @@ Cargo will do lots of thing for us:
 
 
 
+# Scopes and Shadowing
+  The variable in rust have scope, they only accessible inside curly braces.
+   `{      `
+     `let a = 5;`
+   `} //a scoped end here if we try to access a outside this scope we will get error`
 
+  
+ 
+     
 
