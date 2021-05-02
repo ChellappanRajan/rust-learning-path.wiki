@@ -78,6 +78,9 @@ Cargo will do lots of thing for us:
  
      
 # Generic data types
- Generic data type is a type that is defined interms of others. Rather than specifying specific type like string or int, we would define generic type.
+ Generic data type is a type that is defined interms of others. Rather than specifying specific type like string or int, we would define generic type. 
+
+      When we define Generic type it will help us to access inner method and properties of defined data type.
+                
 
 
